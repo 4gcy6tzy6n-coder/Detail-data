@@ -1,0 +1,6 @@
+Rank,Parameter,Correlation
+1,Avg Current,0.5424
+2,Initial V2,0.067
+3,Initial SOC,0.0165
+4,V1,0.0089
+5,Temperature,0.0089

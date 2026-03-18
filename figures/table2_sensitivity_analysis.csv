@@ -1,0 +1,6 @@
+Rank,Parameter,Correlation,Impact Level,Description
+1,Average Current,0.5424,High,Primary driver of TTE
+2,Initial RC Voltage V2,0.067,Low,Secondary RC circuit effect
+3,Initial SOC,0.0165,Low,Initial condition uncertainty
+4,Initial RC Voltage V1,0.0089,Negligible,Primary RC circuit effect
+5,Temperature,0.0089,Negligible,Thermal effect on parameters

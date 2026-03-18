@@ -1,0 +1,10 @@
+Metric,Adaptive BMS,Baseline (Coulomb),Improvement
+SOC Estimation RMSE,2.73%,10.02% (wrong init),73%
+SOC Estimation MAE,2.15%,8.35%,74%
+SOC Estimation Max Error,5.21%,12.8%,59%
+Convergence Time (30% error),9 seconds,N/A,Fast convergence
+Voltage Tracking RMSE,21.5 mV,N/A,High precision
+TTE Prediction MAPE,<10%,N/A,Reliable prediction
+Load Identification Accuracy,74.7%,N/A,Good accuracy
+Temperature Range Valid,Pass (-10°C to 45°C),N/A,Robust
+Aging Test (SOH=70%),Pass,N/A,Validated
